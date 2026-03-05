@@ -1,0 +1,43 @@
+# ============================================================
+#  HARPIA QISKIT STABILIZER v2.0 — requirements.txt
+#  Python >= 3.10 recomendado (testado em 3.10, 3.11, 3.12)
+#  Instalar com:  pip install -r requirements.txt
+# ============================================================
+
+# --- Quantum Core ---
+qiskit>=1.1.0
+qiskit-aer>=0.14.2          # Simulador AerSimulator (statevector, GPU opcional)
+
+# --- Dados & Parquet ---
+pyarrow>=16.0.0              # pa.table + pq.write_table (Snappy compression)
+numpy>=1.26.0                # Arrays, random, mean
+
+# --- HTTP & Async ---
+aiohttp>=3.9.5               # Chamadas assíncronas à API SPHY Cloud
+requests>=2.31.0             # Fallback sync (get_user_inputs / debug)
+
+# --- Progresso ---
+tqdm>=4.66.0                 # Barra de progresso nos batches
+
+# ============================================================
+#  OPCIONAL — acelera ainda mais dependendo do ambiente
+# ============================================================
+
+# GPU (NVIDIA CUDA) — descomente se tiver placa compatível:
+# qiskit-aer-gpu>=0.14.2
+
+# Leitura rápida de Parquet depois dos testes:
+# pandas>=2.2.0
+# polars>=0.20.0              # Alternativa mais rápida ao pandas
+
+# ============================================================
+#  INSTALAÇÃO RÁPIDA (ambiente limpo)
+# ============================================================
+#
+#  python -m venv .venv
+#  source .venv/bin/activate        # Linux/Mac
+#  .venv\Scripts\activate           # Windows
+#  pip install --upgrade pip
+#  pip install -r requirements.txt
+#
+# ============================================================
